@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?= $domainTitle ?> — Архитекторы цифрового интеллекта</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23E6B325'/%3E%3Cpath d='M30 50h40M50 30v40' stroke='%23111' stroke-width='12' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='50' r='12' fill='%23111'/%3E%3C/svg%3E">
+</head>
+<body class="page-body">
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="./#home" class="header__logo">
+                <?= $domainTitle ?>
+            </a>
+
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li class="header__item"><a href="./#home" class="header__link">Главная</a></li>
+                    <li class="header__item"><a href="./#solutions" class="header__link">Решения</a></li>
+                    <li class="header__item"><a href="./#blog" class="header__link">Блог</a></li>
+                    <li class="header__item"><a href="./#technology" class="header__link">Технологии</a></li>
+                    <li class="header__item"><a href="./#cases" class="header__link">Кейсы</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <a href="./#contact" class="btn btn--outline">Связаться</a>
+                <button class="header__burger" aria-label="Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            <section class="hero section-black" id="home">
+                <div class="container">
+                    <div class="hero__content">
+                        <div class="hero__text">
+                            <h1 class="hero__title">
+                                AI-ассистенты,<br>
+                                которые <span class="text-mustard">меняют правила игры</span>
+                            </h1>
+                            <p class="hero__description">
+                                От простых чатиков до инновационных платформ. Переосмыслите подход к автоматизации и коммуникации с клиентами уже сегодня.
+                            </p>
+                            <div class="hero__actions">
+                                <a href="#contact" class="btn btn--mustard">Запросить доступ</a>
+                            </div>
+                        </div>
+            
+                        <div class="hero__visual">
+                            <div class="chat-interface">
+                                <div class="chat-header">
+                                    <div class="chat-status"></div>
+                                    <span>AI Assistant Online</span>
+                                </div>
+                                <div class="chat-messages" id="chat-timeline">
+                                    <div class="message message--user">
+                                        <p>Привет! Мне нужен умный бот для поддержки клиентов.</p>
+                                    </div>
+                                    <div class="message message--bot loading">
+                                        <div class="typing-indicator"><span></span><span></span><span></span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="advantages section-mustard" id="solutions">
+                <div class="marquee-container">
+                    <div class="marquee-content">
+                        <span>Инновационная технология</span>
+                        <span class="divider">•</span>
+                        <span>Пассивный доход</span>
+                        <span class="divider">•</span>
+                        <span>Быстрый старт</span>
+                        <span class="divider">•</span>
+                        <span>Стратегия роста</span>
+                        <span class="divider">•</span>
+                        <span>Инновационная технология</span>
+                        <span class="divider">•</span>
+                        <span>Пассивный доход</span>
+                        <span class="divider">•</span>
+                        <span>Быстрый старт</span>
+                        <span class="divider">•</span>
+                        <span>Стратегия роста</span>
+                        <span class="divider">•</span>
+                    </div>
+                </div>
+            
+                <div class="container">
+                    <div class="advantages__header">
+                        <h2 class="section-title">
+                            Решения, которые<br>
+                            работают на вас
+                        </h2>
+                        <p class="section-subtitle">
+                            Мы объединили передовую цифровую инфраструктуру и простоту использования. 
+                            Вам не нужно быть программистом, чтобы управлять будущим.
+                        </p>
+                    </div>
+            
+                    <div class="advantages__grid">
+                        <div class="adv-card">
+                            <div class="adv-card__icon">
+                                <i data-lucide="zap"></i>
+                            </div>
+                            <h3 class="adv-card__title">Быстрый старт</h3>
+                            <p class="adv-card__desc">
+                                Подключение занимает 2 минуты. Удобная адаптация без сложностей и лишних настроек.
+                            </p>
+                        </div>
+            
+                        <div class="adv-card">
+                            <div class="adv-card__icon">
+                                <i data-lucide="trending-up"></i>
+                            </div>
+                            <h3 class="adv-card__title">Стратегия роста</h3>
+                            <p class="adv-card__desc">
+                                Практики, применимые уже сегодня. Оцените перспективы проекта и расширьте горизонты.
+                            </p>
+                        </div>
+            
+                        <div class="adv-card">
+                            <div class="adv-card__icon">
+                                <i data-lucide="cpu"></i>
+                            </div>
+                            <h3 class="adv-card__title">Технология нового поколения</h3>
+                            <p class="adv-card__desc">
+                                AI-инструменты для реальных задач. Стабильная платформа, доступная в Европе.
+                            </p>
+                        </div>
+            
+                        <div class="adv-card">
+                            <div class="adv-card__icon">
+                                <i data-lucide="shield-check"></i>
+                            </div>
+                            <h3 class="adv-card__title">Экспертная поддержка</h3>
+                            <p class="adv-card__desc">
+                                Проверенный партнер на всех этапах. Мы гарантируем безопасность данных и стабильность.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="technology section-black" id="technology">
+                <div class="container">
+                    <div class="tech-header">
+                        <h2 class="section-title text-white">
+                            Технология <span class="text-mustard">нового поколения</span>
+                        </h2>
+                        <p class="section-subtitle text-gray">
+                            Пошаговый путь, понятный каждому. От идеи до готового AI-ассистента.
+                        </p>
+                    </div>
+            
+                    <div class="timeline">
+                        <div class="timeline-line">
+                            <div class="timeline-progress"></div>
+                        </div>
+            
+                        <div class="timeline-item left">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="step-number">01</span>
+                                <h3 class="step-title">Анализ и Стратегия</h3>
+                                <p class="step-desc">
+                                    Мы помогаем оценить перспективы проекта. Выявляем узкие места и проектируем архитектуру бота, которая решает реальные задачи.
+                                </p>
+                            </div>
+                        </div>
+            
+                        <div class="timeline-item right">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="step-number">02</span>
+                                <h3 class="step-title">Интеграция AI-ядра</h3>
+                                <p class="step-desc">
+                                    Внедряем передовую цифровую инфраструктуру. Настройка нейросетей под специфику вашего бизнеса и языка общения.
+                                </p>
+                            </div>
+                        </div>
+            
+                        <div class="timeline-item left">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="step-number">03</span>
+                                <h3 class="step-title">Тестирование и Запуск</h3>
+                                <p class="step-desc">
+                                    Проверка безопасности и стабильности. Платформа технически полностью готова к высоким нагрузкам.
+                                </p>
+                            </div>
+                        </div>
+            
+                        <div class="timeline-item right">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="step-number">04</span>
+                                <h3 class="step-title">Масштабирование</h3>
+                                <p class="step-desc">
+                                    Технологии, которые работают на вас долгосрочно. Поддержка, обновления и расширение функционала по запросу.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tech-footer">
+                        <a href="#contact" class="btn btn--mustard">Начать сейчас</a>
+                    </div>
+                </div>
+            </section>
+            <section class="blog section-mustard" id="blog">
+                <div class="container">
+                    <div class="blog__header">
+                        <h2 class="section-title">
+                            Инсайты и <span class="text-white-stroke">Новости</span>
+                        </h2>
+                        <a href="#contact" class="btn-link">
+                            Смотреть все
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                    </div>
+            
+                    <div class="blog__grid">
+                        <article class="blog-card">
+                            <div class="blog-card__image">
+                                <div class="placeholder-img" style="background: linear-gradient(45deg, #333, #111);"></div>
+                                <span class="blog-card__tag">Технологии</span>
+                            </div>
+                            <div class="blog-card__content">
+                                <span class="blog-card__date">12 Фев 2026</span>
+                                <h3 class="blog-card__title">
+                                    AI-инструменты для реальных задач: обзор рынка
+                                </h3>
+                                <p class="blog-card__excerpt">
+                                    Как передовая цифровая инфраструктура помогает сократить расходы на поддержку клиентов на 40%.
+                                </p>
+                                <a href="#contact" class="blog-card__link">Читать далее</a>
+                            </div>
+                        </article>
+            
+                        <article class="blog-card">
+                            <div class="blog-card__image">
+                                <div class="placeholder-img" style="background: linear-gradient(45deg, #444, #222);"></div>
+                                <span class="blog-card__tag">Бизнес</span>
+                            </div>
+                            <div class="blog-card__content">
+                                <span class="blog-card__date">10 Фев 2026</span>
+                                <h3 class="blog-card__title">
+                                    Стратегия роста на базе инноваций
+                                </h3>
+                                <p class="blog-card__excerpt">
+                                    Воплотите мечты в реальность. Практики, применимые уже сегодня для масштабирования в Европе.
+                                </p>
+                                <a href="#contact" class="blog-card__link">Читать далее</a>
+                            </div>
+                        </article>
+            
+                        <article class="blog-card">
+                            <div class="blog-card__image">
+                                <div class="placeholder-img" style="background: linear-gradient(45deg, #555, #111);"></div>
+                                <span class="blog-card__tag">Тренды</span>
+                            </div>
+                            <div class="blog-card__content">
+                                <span class="blog-card__date">05 Фев 2026</span>
+                                <h3 class="blog-card__title">
+                                    Почему чат-боты меняют правила игры
+                                </h3>
+                                <p class="blog-card__excerpt">
+                                    Платформа уже доступна в Европе. Узнайте, как автоматизация влияет на лояльность пользователей.
+                                </p>
+                                <a href="#contact" class="blog-card__link">Читать далее</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section class="cases section-black" id="cases">
+                <div class="container">
+                    <div class="cases__header">
+                        <h2 class="section-title text-white">
+                            Реализованные <span class="text-mustard">Проекты</span>
+                        </h2>
+                        <p class="section-subtitle text-gray">
+                            Мы не просто пишем код. Мы создаем инструменты, которые приносят прибыль.
+                        </p>
+                    </div>
+            
+                    <div class="cases__list">
+                        
+                        <div class="case-item">
+                            <div class="case-item__content">
+                                <span class="case-number">01</span>
+                                <h3 class="case-title">E-commerce Bot для Fashion-бренда</h3>
+                                <p class="case-desc">
+                                    Автоматизация обработки заказов в Instagram Direct. Бот консультирует по размерам, проверяет наличие и оформляет доставку.
+                                </p>
+                                
+                                <div class="case-stats">
+                                    <div class="stat">
+                                        <span class="stat-value">+40%</span>
+                                        <span class="stat-label">Конверсия в покупку</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-value">24/7</span>
+                                        <span class="stat-label">Режим работы</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="case-tags">
+                                    <span>Instagram API</span>
+                                    <span>OpenAI</span>
+                                    <span>Node.js</span>
+                                </div>
+                            </div>
+                            
+                            <div class="case-item__visual">
+                                <div class="terminal-window">
+                                    <div class="terminal-header">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                    </div>
+                                    <div class="terminal-body">
+                                        <p><span class="cmd">></span> init_order_process()</p>
+                                        <p class="success">✓ User detected: @italy_fashion</p>
+                                        <p class="success">✓ Item: "Summer Dress" found</p>
+                                        <p><span class="cmd">></span> generate_payment_link...</p>
+                                        <p class="highlight">Link Generated [200 OK]</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <div class="case-item reverse">
+                            <div class="case-item__content">
+                                <span class="case-number">02</span>
+                                <h3 class="case-title">Support AI для Финтех-стартапа</h3>
+                                <p class="case-desc">
+                                    Умный ассистент первой линии поддержки. Решает 80% типовых запросов без участия оператора (сброс пароля, лимиты, выписки).
+                                </p>
+                                
+                                <div class="case-stats">
+                                    <div class="stat">
+                                        <span class="stat-value">-65%</span>
+                                        <span class="stat-label">Нагрузка на колл-центр</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-value">0.5с</span>
+                                        <span class="stat-label">Скорость ответа</span>
+                                    </div>
+                                </div>
+            
+                                <div class="case-tags">
+                                    <span>Telegram Bot</span>
+                                    <span>Python</span>
+                                    <span>Machine Learning</span>
+                                </div>
+                            </div>
+            
+                            <div class="case-item__visual">
+                                <div class="terminal-window">
+                                    <div class="terminal-header">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                    </div>
+                                    <div class="terminal-body">
+                                        <p><span class="cmd">></span> analyze_request(text)</p>
+                                        <p>Input: "Как сменить пин-код?"</p>
+                                        <p class="success">✓ Intent identified: [security_change_pin]</p>
+                                        <p><span class="cmd">></span> send_instructions()</p>
+                                        <p class="highlight">Ticket Closed automatically</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <div class="case-item">
+                            <div class="case-item__content">
+                                <span class="case-number">03</span>
+                                <h3 class="case-title">Lead Gen Bot для Недвижимости</h3>
+                                <p class="case-desc">
+                                    Квалификация лидов перед передачей риелтору. Бот задает вопросы о бюджете, районе и типе жилья, отсеивая нецелевые заявки.
+                                </p>
+                                
+                                <div class="case-stats">
+                                    <div class="stat">
+                                        <span class="stat-value">3x</span>
+                                        <span class="stat-label">Рост качественных лидов</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-value">100%</span>
+                                        <span class="stat-label">Обработка заявок</span>
+                                    </div>
+                                </div>
+            
+                                <div class="case-tags">
+                                    <span>WhatsApp Business</span>
+                                    <span>CRM Integration</span>
+                                    <span>Dialogflow</span>
+                                </div>
+                            </div>
+            
+                            <div class="case-item__visual">
+                                <div class="terminal-window">
+                                    <div class="terminal-header">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                    </div>
+                                    <div class="terminal-body">
+                                        <p><span class="cmd">></span> new_lead_entry()</p>
+                                        <p>Budget: > €500,000</p>
+                                        <p>Location: Rome, Center</p>
+                                        <p class="success">✓ High Priority Lead</p>
+                                        <p><span class="cmd">></span> notify_agent_sales()</p>
+                                        <p class="highlight">Notification Sent</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+            
+                    </div>
+                </div>
+            </section>
+            <section class="contact section-mustard" id="contact">
+                <div class="container">
+                    <div class="contact__grid">
+                        
+                        <div class="contact__info">
+                            <h2 class="contact__title">
+                                Свяжитесь с нами
+                            </h2>
+                            <p class="contact__desc">
+                                Готовы обсудить ваш проект? Оставьте заявку, и мы свяжемся с вами для бесплатной консультации по стратегии внедрения AI.
+                            </p>
+            
+                            <div class="contact__details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Телефон (Италия)</span>
+                                    <a href="tel:+390697637824" class="detail-value">+39 06 9763 7824</a>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Email</span>
+                                    <a href="mailto:support@<?= $fullDomain ?>" class="detail-value">support@<?= $fullDomain ?></a>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Офис</span>
+                                    <span class="detail-value">Via Vittorio Veneto, 112,<br>00187 Roma RM, Italy</span>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <div class="contact__form-wrapper">
+                            <form id="contactForm" class="contact-form">
+                                
+                                <div class="form-group">
+                                    <label for="name">Ваше имя</label>
+                                    <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+                                </div>
+            
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" placeholder="hello@company.com" required>
+                                </div>
+            
+                                <div class="form-group">
+                                    <label for="phone">Телефон</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="+39 333 123 4567" required>
+                                    <span class="error-message" id="phoneError">Введите корректный номер (только цифры)</span>
+                                </div>
+            
+                                <div class="form-group captcha-group">
+                                    <label for="captcha">Сколько будет: <span id="captchaMath">3 + 5</span> = ?</label>
+                                    <input type="number" id="captcha" name="captcha" required>
+                                    <span class="error-message" id="captchaError">Неверный ответ</span>
+                                </div>
+            
+                                <div class="form-group checkbox-group">
+                                    <input type="checkbox" id="agreement" name="agreement" required>
+                                    <label for="agreement">
+                                        Я соглашаюсь с <a class="link" href="./personal-data-policy.php" target="_blank">Политикой обработки персональных данных</a>
+                                    </label>
+                                </div>
+            
+                                <button type="submit" class="btn btn--submit">
+                                    <span class="btn-text">Отправить заявку</span>
+                                    <span class="btn-loader"></span>
+                                </button>
+                            </form>
+            
+                            <div class="success-message" id="successMessage">
+                                <div class="success-icon">
+                                    <i data-lucide="check"></i>
+                                </div>
+                                <h3>Заявка принята!</h3>
+                                <p>Мы свяжемся с вами в течение рабочего дня.</p>
+                            </div>
+                        </div>
+            
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer section-mustard">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a href="./#home" class="footer__logo"><?= $domainTitle ?></a>
+                    <p class="footer__desc">
+                        Передовая цифровая инфраструктура для вашего бизнеса. 
+                        Разрабатываем AI-ассистентов, которые меняют правила игры.
+                    </p>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__links">
+                        <li><a href="./#home">Главная</a></li>
+                        <li><a href="./#solutions">Решения</a></li>
+                        <li><a href="./#blog">Блог</a></li>
+                        <li><a href="./#contact">Контакты</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Правовая информация</h3>
+                    <ul class="footer__links">
+                        <li><a href="./privacy.php">Privacy Policy</a></li>
+                        <li><a href="./cookies.php">Cookie Policy</a></li>
+                        <li><a href="./terms.php">Terms of Service</a></li>
+                        <li><a href="./return.php">Return Policy</a></li>
+                        <li><a href="./disclaimer.php">Disclaimer</a></li>
+                        <li><a href="./contact.php">Contact Us</a></li>
+                        <li><a href="./personal-data-policy.php">Data Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__contacts">
+                        <li>
+                            <i data-lucide="map-pin"></i>
+                            <span>Via Vittorio Veneto, 112, 00187 Roma RM, Italy</span>
+                        </li>
+                        <li>
+                            <i data-lucide="phone"></i>
+                            <a href="tel:+390697637824">+39 06 9763 7824</a>
+                        </li>
+                        <li>
+                            <i data-lucide="mail"></i>
+                            <a href="mailto:hello@<?= $fullDomain ?>">hello@<?= $fullDomain ?></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2025 <?= $domainTitle ?>. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+    <div class="cookie-popup" id="cookiePopup">
+        <div class="cookie-content">
+            <p>
+                Мы используем cookies для улучшения работы сайта. 
+                Продолжая, вы соглашаетесь с <a href="./personal-data-policy.php">Политикой конфиденциальности</a>.
+            </p>
+            <button id="acceptCookies" class="btn btn--small">Принять</button>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
